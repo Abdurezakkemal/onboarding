@@ -1,16 +1,26 @@
 # onboarding
 
-A new Flutter project.
+A Flutter onboarding screen with a custom illustration and a Get Started button.
+
+## Features
+
+- Custom painted onboarding graphic
+- Full-screen onboarding layout
+- Material theming with seeded color palette
+- Minimal single-screen user flow
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Open a terminal in the `onboarding` folder.
+2. Run `flutter pub get` to install dependencies.
+3. Start the app with `flutter run -d chrome` or `flutter run -d <device-id>`.
 
-A few resources to get you started if this is your first Flutter project:
+## Project Structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- `lib/main.dart` — app entry point and onboarding screen implementation
+- `lib/main.dart` contains `OnboardingApp`, `OnboardingScreen`, and `BoardArtistPainter`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+
+- The `Get Started` button currently has an empty `onPressed` callback.
+- The onboarding screen is implemented using a custom painter to draw the board illustration.
